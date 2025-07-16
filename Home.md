@@ -11,6 +11,6 @@ Welcome to the InsightPrep wiki!
   - Rest API Message Protocol
   - WebSocket Message Protocol
 - 🛠️ System Design
-  - [Stack]()
+  - [Stack](https://github.com/sgn07124/InsightPrep/wiki/Stack)
   - [System Architecture]()
   - [ERD]()
